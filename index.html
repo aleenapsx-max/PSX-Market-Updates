@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>PSX Market Updates | Daily Market Dashboard</title>
+<style>
+:root{--ink:#17202a;--muted:#687386;--line:#e7ebf0;--blue:#173f72;--pale:#f5f7fa;--green:#16845b;--red:#c44747}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}
+header{border-bottom:1px solid var(--line);padding:22px max(20px,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:20px;font-weight:700;letter-spacing:.2px}.brand span{color:var(--blue)}.sub{color:var(--muted);font-size:12px;margin-top:3px}
+.wrap{max-width:1180px;margin:28px auto;padding:0 20px}.top{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+h1{font-size:27px;margin:0 0 5px}.muted{color:var(--muted)}.stamp{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.panel{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff}.panel h2{font-size:15px;margin:0 0 14px}.metric{font-size:25px;font-weight:700;margin:8px 0}.metric-note{font-size:12px;color:var(--muted)}
+.section{margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section-head h2{font-size:18px;margin:0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-size:13px}th{background:var(--pale);color:#536071;font-weight:600}tr:last-child td{border-bottom:0}
+.notice{margin-top:20px;background:#f7f9fc;border:1px solid var(--line);padding:15px;border-radius:10px;color:#536071;font-size:13px}
+footer{border-top:1px solid var(--line);margin-top:35px;padding:22px 20px;text-align:center;color:var(--muted);font-size:12px}
+.watermark{font-size:12px;letter-spacing:2px;color:#8a96a5;text-transform:uppercase}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:23px}header{padding:18px 20px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div><div class="brand"><span>PSX</span> MARKET UPDATES</div><div class="sub">Pakistan Stock Exchange · Daily market dashboard</div></div><div class="watermark">PSX Market Updates</div></header>
+<main class="wrap">
+<div class="top"><div><h1>Market Overview</h1><div class="muted">A clean place for your daily PSX closing report.</div></div><div class="stamp" id="today">Loading date…</div></div>
+<div class="grid">
+<section class="panel"><h2>KSE-100 Index</h2><div class="metric">—</div><div class="metric-note">Live value not connected</div></section>
+<section class="panel"><h2>Change</h2><div class="metric">—</div><div class="metric-note">Awaiting verified market data</div></section>
+<section class="panel"><h2>Volume</h2><div class="metric">—</div><div class="metric-note">Awaiting verified market data</div></section>
+<section class="panel"><h2>Market Status</h2><div class="metric" style="font-size:20px">Data pending</div><div class="metric-note">No live feed connected</div></section>
+</div>
+<section class="section"><div class="section-head"><h2>Market Movers</h2><span class="muted" style="font-size:12px">Verified data required</span></div><div class="grid">
+<div class="panel"><h2>Top Gainers</h2><p class="muted">No verified data available yet.</p></div>
+<div class="panel"><h2>Top Losers</h2><p class="muted">No verified data available yet.</p></div>
+<div class="panel"><h2>Most Active</h2><p class="muted">No verified data available yet.</p></div>
+<div class="panel"><h2>Market News</h2><p class="muted">Daily updates will appear here once a data source is configured.</p></div>
+</div></section>
+<section class="section"><div class="section-head"><h2>Watchlist</h2><span class="muted" style="font-size:12px">Add verified prices after feed setup</span></div><div class="table-wrap"><table><thead><tr><th>Symbol</th><th>Company</th><th>Current Price</th><th>Change</th><th>Volume</th></tr></thead><tbody><tr><td colspan="5" class="muted">No live stock data connected yet. Figures will not be displayed until a reliable feed is configured.</td></tr></tbody></table></div></section>
+<div class="notice"><strong>Data status:</strong> This is the initial website layout. It does not yet receive live PSX/BMA Trade data and cannot independently generate or send a 4:00 PM report. A permitted market-data/API connection and an automation service are required before those features can work.</div>
+</main>
+<footer><div class="watermark">PSX Market Updates</div><div style="margin-top:7px">Prepared by Aleena · BMA Capital Management</div><div style="margin-top:5px">Market information is for educational purposes only. Verify prices before making investment decisions.</div></footer>
+<script>document.getElementById('today').textContent=new Intl.DateTimeFormat('en-PK',{dateStyle:'full'}).format(new Date());</script>
+</body></html>
